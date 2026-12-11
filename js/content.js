@@ -584,6 +584,9 @@ window.COAT_UI = {
   might: { fightingTitle: "Who am I fighting for?", outcomesTitle: "Likely outcomes from using might" },
   decay: { week: "Week", noteSent: "note sent", notesSent: "notes sent", strength: "strength" },
   laugh: { meter: "Laughter" },
+  warmth: { x: "Warmth", y: "Competence", low: "low", high: "high" },
+  email: { words: "words" },
+  pathos: { caption: "The pathos portfolio, Class 7." },
   rack: { takenOff: "taken off" },
   signature: { clear: "Clear" },
   repeat: {
