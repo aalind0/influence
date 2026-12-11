@@ -1,0 +1,6 @@
+# Build brief and local artifacts stay out of the public repo
+BRIEF.md
+the-coat-build-prompt.md
+the-coat.zip
+.DS_Store
+.claude/

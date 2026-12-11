@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Coat</title>
+<meta name="description" content="A style I’m tailoring, one borrowed piece at a time.">
+<meta name="theme-color" content="#2B2D31">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+
+<!-- Shared SVG paint servers, used by both coats -->
+<svg class="svg-defs" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <pattern id="wool" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#2B2D31"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#33363B" stroke-width="2"/>
+    </pattern>
+    <pattern id="wool-dim" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#1E1F22"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#242629" stroke-width="2"/>
+    </pattern>
+    <radialGradient id="brass-face" cx=".38" cy=".32" r=".8">
+      <stop offset="0" stop-color="#E2C48E"/>
+      <stop offset=".55" stop-color="#B08D57"/>
+      <stop offset="1" stop-color="#6E5532"/>
+    </radialGradient>
+  </defs>
+</svg>
+
+<div class="tape" aria-hidden="true">
+  <div class="tape__marker"></div>
+  <span class="tape__readout"></span>
+</div>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="nav__mark" href="#top">The Coat</a>
+    <nav class="nav__primary" aria-label="Sections">
+      <ul class="nav__links" data-slot="nav"></ul>
+    </nav>
+    <button class="woven woven--dark nav__menu" type="button" aria-expanded="false" aria-controls="sheet" hidden></button>
+  </div>
+</header>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" hidden>
+  <div class="sheet__top">
+    <span class="nav__mark" aria-hidden="true">The Coat</span>
+    <button class="woven woven--dark sheet__close" type="button"></button>
+  </div>
+  <ul class="sheet__links" data-slot="sheet"></ul>
+</div>
+
+<main id="main">
+
+  <!-- 1 · Hero -->
+  <section id="top" class="section hero wool" aria-labelledby="top-h">
+    <div class="container hero__grid">
+      <div class="hero__text" data-slot="hero"></div>
+
+      <div class="hero__coat coat-wrap">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="40 18 520 712" class="coat coat--hero" id="hero-coat" aria-hidden="true" focusable="false">
+          <g class="hp" data-piece="sleeves">
+            <g class="part" data-part="sleeve-l">
+              <path d="M175,105 Q128,180 116,300 L92,560 L142,570 L168,380 L190,262 Z"/>
+              <path class="detail" d="M95,528 L146,537 L142,570 L92,560 Z"/>
+              <text class="cut-label" x="138" y="330" transform="rotate(-82 138 330)" data-label="sleeves"></text>
+            </g>
+            <g class="part" data-part="sleeve-r">
+              <path d="M425,105 Q472,180 484,300 L508,560 L458,570 L432,380 L410,262 Z"/>
+              <path class="detail" d="M505,528 L454,537 L458,570 L508,560 Z"/>
+            </g>
+          </g>
+
+          <g class="part part--body" data-part="body">
+            <path class="coat-body" d="M262,70 L175,105 L190,262 L196,400 L180,690 Q300,708 420,690 L404,400 L410,262 L425,105 L338,70 L300,305 Z"/>
+          </g>
+
+          <g class="hp" data-piece="lining">
+            <g class="part" data-part="lining">
+              <path d="M262,70 Q300,96 338,70 L300,305 Z"/>
+              <text class="cut-label cut-label--lining" x="300" y="135" data-label="lining"></text>
+            </g>
+          </g>
+
+          <g class="hp" data-piece="shoulders">
+            <g class="part" data-part="shoulder-l"><path d="M262,70 L175,105 L182,138 L254,112 Z"/></g>
+            <g class="part" data-part="shoulder-r"><path d="M338,70 L425,105 L418,138 L346,112 Z"/></g>
+          </g>
+
+          <g class="hp" data-piece="lapels">
+            <g class="part" data-part="lapel-l"><path d="M262,70 L270,86 L238,150 L246,160 L232,170 Q262,252 300,305 Z"/></g>
+            <g class="part" data-part="lapel-r"><path d="M338,70 L330,86 L362,150 L354,160 L368,170 Q338,252 300,305 Z"/></g>
+          </g>
+
+          <g class="hp" data-piece="collar">
+            <g class="part" data-part="collar">
+              <path d="M255,48 Q300,34 345,48 L338,70 Q300,96 262,70 Z"/>
+              <path d="M255,48 L262,70 L270,86 L238,150 L226,140 Z"/>
+              <path d="M345,48 L338,70 L330,86 L362,150 L374,140 Z"/>
+              <text class="cut-label" x="300" y="22" data-label="collar"></text>
+            </g>
+          </g>
+
+          <g class="hp" data-piece="pockets">
+            <g class="part" data-part="pocket-l">
+              <path d="M206,470 L272,466 L273,492 L207,497 Z"/>
+              <text class="cut-label" x="240" y="522" data-label="pockets"></text>
+            </g>
+            <g class="part" data-part="pocket-r"><path d="M394,470 L328,466 L327,492 L393,497 Z"/></g>
+            <g class="part" data-part="pocket-c"><path d="M338,196 L384,192 L385,204 L339,208 Z"/></g>
+          </g>
+
+          <g class="hp seams" data-piece="seams">
+            <path pathLength="100" d="M300,305 L300,700"/>
+            <path pathLength="100" d="M222,128 Q236,300 226,690"/>
+            <path pathLength="100" d="M378,128 Q364,300 374,690"/>
+            <path pathLength="100" d="M190,262 L196,400 L182,686"/>
+            <path pathLength="100" d="M410,262 L404,400 L418,686"/>
+            <path pathLength="100" d="M140,300 L114,548"/>
+            <path pathLength="100" d="M460,300 L486,548"/>
+          </g>
+
+          <g class="hp" data-piece="buttons">
+            <g class="btn"><circle cx="300" cy="340" r="8"/><g class="holes"><circle cx="297.6" cy="337.6" r="1.3"/><circle cx="302.4" cy="337.6" r="1.3"/><circle cx="297.6" cy="342.4" r="1.3"/><circle cx="302.4" cy="342.4" r="1.3"/></g></g>
+            <g class="btn"><circle cx="300" cy="420" r="8"/><g class="holes"><circle cx="297.6" cy="417.6" r="1.3"/><circle cx="302.4" cy="417.6" r="1.3"/><circle cx="297.6" cy="422.4" r="1.3"/><circle cx="302.4" cy="422.4" r="1.3"/></g></g>
+            <g class="btn"><circle cx="300" cy="500" r="8"/><g class="holes"><circle cx="297.6" cy="497.6" r="1.3"/><circle cx="302.4" cy="497.6" r="1.3"/><circle cx="297.6" cy="502.4" r="1.3"/><circle cx="302.4" cy="502.4" r="1.3"/></g></g>
+            <g class="btn"><circle cx="300" cy="580" r="8"/><g class="holes"><circle cx="297.6" cy="577.6" r="1.3"/><circle cx="302.4" cy="577.6" r="1.3"/><circle cx="297.6" cy="582.4" r="1.3"/><circle cx="302.4" cy="582.4" r="1.3"/></g></g>
+          </g>
+        </svg>
+        <button class="hero__skip" type="button" hidden></button>
+      </div>
+
+      <aside class="hero__today" data-slot="today"></aside>
+    </div>
+  </section>
+
+  <!-- 2 · The Fitting -->
+  <section id="fitting" class="section paper" aria-labelledby="fitting-h">
+    <div class="container" data-slot="fitting"></div>
+  </section>
+
+  <!-- 3 · The Coat -->
+  <section id="coat" class="section wool" aria-labelledby="coat-h">
+    <div class="container">
+      <div data-slot="coat-intro"></div>
+      <div class="coat-layout">
+        <div class="coat-stage">
+          <div class="coat-wrap coat-wrap--stage">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="70 22 460 702" class="coat coat--stage" id="coat-svg" role="group" aria-label="The coat. Each part is a lesson.">
+              <g id="piece-sleeves" class="piece" data-piece="sleeves">
+                <path d="M175,105 Q128,180 116,300 L92,560 L142,570 L168,380 L190,262 Z"/>
+                <path d="M425,105 Q472,180 484,300 L508,560 L458,570 L432,380 L410,262 Z"/>
+                <path class="detail" d="M95,528 L146,537 L142,570 L92,560 Z"/>
+                <path class="detail" d="M505,528 L454,537 L458,570 L508,560 Z"/>
+              </g>
+
+              <path id="body" class="coat-body" d="M262,70 L175,105 L190,262 L196,400 L180,690 Q300,708 420,690 L404,400 L410,262 L425,105 L338,70 L300,305 Z"/>
+
+              <g id="piece-lining" class="piece" data-piece="lining">
+                <path d="M262,70 Q300,96 338,70 L300,305 Z"/>
+              </g>
+
+              <g id="piece-shoulders" class="piece" data-piece="shoulders">
+                <path d="M262,70 L175,105 L182,138 L254,112 Z"/>
+                <path d="M338,70 L425,105 L418,138 L346,112 Z"/>
+              </g>
+
+              <g id="piece-lapels" class="piece" data-piece="lapels">
+                <path d="M262,70 L270,86 L238,150 L246,160 L232,170 Q262,252 300,305 Z"/>
+                <path d="M338,70 L330,86 L362,150 L354,160 L368,170 Q338,252 300,305 Z"/>
+              </g>
+
+              <g id="piece-collar" class="piece" data-piece="collar">
+                <path d="M255,48 Q300,34 345,48 L338,70 Q300,96 262,70 Z"/>
+                <path d="M255,48 L262,70 L270,86 L238,150 L226,140 Z"/>
+                <path d="M345,48 L338,70 L330,86 L362,150 L374,140 Z"/>
+              </g>
+
+              <g id="piece-pockets" class="piece" data-piece="pockets">
+                <path d="M206,470 L272,466 L273,492 L207,497 Z"/>
+                <path d="M394,470 L328,466 L327,492 L393,497 Z"/>
+                <path d="M338,196 L384,192 L385,204 L339,208 Z"/>
+              </g>
+
+              <g id="piece-seams" class="piece seams" data-piece="seams">
+                <path d="M300,305 L300,700"/>
+                <path d="M222,128 Q236,300 226,690"/>
+                <path d="M378,128 Q364,300 374,690"/>
+                <path d="M190,262 L196,400 L182,686"/>
+                <path d="M410,262 L404,400 L418,686"/>
+                <path d="M140,300 L114,548"/>
+                <path d="M460,300 L486,548"/>
+                <path class="hit" d="M300,305 L300,700 M222,128 Q236,300 226,690 M378,128 Q364,300 374,690"/>
+              </g>
+
+              <g id="piece-buttons" class="piece" data-piece="buttons">
+                <circle cx="300" cy="340" r="8"/>
+                <circle cx="300" cy="420" r="8"/>
+                <circle cx="300" cy="500" r="8"/>
+                <circle cx="300" cy="580" r="8"/>
+                <g class="holes">
+                  <circle cx="297.6" cy="337.6" r="1.3"/><circle cx="302.4" cy="337.6" r="1.3"/><circle cx="297.6" cy="342.4" r="1.3"/><circle cx="302.4" cy="342.4" r="1.3"/>
+                  <circle cx="297.6" cy="417.6" r="1.3"/><circle cx="302.4" cy="417.6" r="1.3"/><circle cx="297.6" cy="422.4" r="1.3"/><circle cx="302.4" cy="422.4" r="1.3"/>
+                  <circle cx="297.6" cy="497.6" r="1.3"/><circle cx="302.4" cy="497.6" r="1.3"/><circle cx="297.6" cy="502.4" r="1.3"/><circle cx="302.4" cy="502.4" r="1.3"/>
+                  <circle cx="297.6" cy="577.6" r="1.3"/><circle cx="302.4" cy="577.6" r="1.3"/><circle cx="297.6" cy="582.4" r="1.3"/><circle cx="302.4" cy="582.4" r="1.3"/>
+                </g>
+              </g>
+
+              <g class="pins" aria-hidden="true"></g>
+            </svg>
+          </div>
+          <div class="coat-chips" data-slot="coat-chips"></div>
+        </div>
+        <div class="pieces" data-slot="pieces"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · The Fitting-Room Mirror -->
+  <section id="mirror" class="section wool-3" aria-labelledby="mirror-h">
+    <div class="container container--narrow" data-slot="mirror"></div>
+  </section>
+
+  <!-- 5 · Left on the Rack -->
+  <section id="rack" class="section paper" aria-labelledby="rack-h">
+    <div class="container" data-slot="rack"></div>
+  </section>
+
+  <!-- 6 · Fittings -->
+  <section id="fittings" class="section paper" aria-labelledby="fittings-h">
+    <div class="container" data-slot="fittings"></div>
+  </section>
+
+  <!-- 7 · How This Coat Is Cut -->
+  <section id="cut" class="section paper-2" aria-labelledby="cut-h">
+    <div class="container" data-slot="cut"></div>
+  </section>
+
+  <!-- 8 · Close -->
+  <section id="close" class="section wool close">
+    <div class="container" data-slot="close"></div>
+  </section>
+
+  <!-- 9 · The Label -->
+  <section id="label" class="section paper" aria-labelledby="label-h">
+    <div class="container" data-slot="label"></div>
+  </section>
+
+</main>
+
+<footer class="footer paper">
+  <div class="container" data-slot="footer"></div>
+</footer>
+
+<noscript><p class="noscript">JavaScript is needed to show this page and its interactive parts.</p></noscript>
+
+<script src="js/content.js" defer></script>
+<script src="js/ics.js" defer></script>
+<script src="js/demos.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>
